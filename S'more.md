@@ -1,0 +1,1 @@
+S'more is a iOS music app that allows you to combine all your streaming services into one.
