@@ -1,3 +1,4 @@
-[Home](https://github.com/s-more/Smore/wiki)
-[S'more](https://github.com/s-more/Smore/wiki/S'more)
-[Privacy Policy](https://github.com/s-more/Smore/wiki/Privacy-Policy)
+**Smore**
+* [Home](https://github.com/s-more/Smore/wiki)
+* [S'more](https://github.com/s-more/Smore/wiki/S'more)
+* [Privacy Policy](https://github.com/s-more/Smore/wiki/Privacy-Policy)
