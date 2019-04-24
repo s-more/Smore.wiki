@@ -1,6 +1,6 @@
 **Welcome to the S'more wiki**
 
-Download S’more today, where you can listen to music from all your favorite services (Spotify, Youtube, etc.) all in one!
+**Download S’more today, where you can listen to music from all your favorite services (Spotify, Youtube, etc.) all in one!**
 
 If you want to look at out project, check it out [here](https://github.com/s-more/Smore)
 
